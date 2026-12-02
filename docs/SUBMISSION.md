@@ -4,6 +4,11 @@ The technical deliverables and independent review are complete as of 23 November
 This guide describes what to submit and what you still need to do personally. It is not a
 claim of UZEM upload, student rehearsal/attendance or professor acceptance.
 
+Final documentation synchronized on 2 December: use the verified student-supplied report for
+**MOAZ GAD — 210303842** at docs/final-report.docx and its matching PDF preview. Its edition
+remains 23 November; the historical 18 commits across 16 dates refer to 8–23 November, before
+this later documentation commit. The approved Word file is preserved without redesign.
+
 ## Deliverable map
 
 | Deliverable | Location in this project |
@@ -16,9 +21,9 @@ claim of UZEM upload, student rehearsal/attendance or professor acceptance.
 | Accurate UML | docs/current-uml.svg and docs/uml/*.svg; corresponding editable .dot files; signatures/legend in docs/UML_GUIDE.md |
 | Oral-defense preparation | docs/DEFENSE.md, DEFENSE_DEMO.md and DEFENSE_EXERCISE.md |
 | Requirements/testing/review evidence | docs/REQUIREMENTS.md, TEST_MATRIX.md, VERIFICATION.md and FINAL_REVIEW.md |
-| Genuine development record | Existing private GitHub repository and docs/DEVELOPMENT_PLAN.md; earlier dated reviews remain historical evidence |
+| Genuine development record | Existing PUBLIC GitHub repository and docs/DEVELOPMENT_PLAN.md; earlier dated reviews remain historical evidence |
 
-Private repository: https://github.com/Mo3azGad/banking-management-system
+**PUBLIC repository:** https://github.com/Mo3azGad/banking-management-system
 
 ## Run and review on your laptop
 
@@ -41,27 +46,29 @@ superseded and must not be mistaken for the final report/model.
 
 ## Source archive
 
-The session result provides the actual final-commit source ZIP and SHA-256. It is stored outside
-tracked source so that the package does not recursively contain itself. To reproduce a ZIP from
-a verified clean committed revision, run from the existing repository:
+The earlier 23 November source ZIP contains the older generic report and is a historical package.
+Do not use that Word copy for submission. Download the current docs/final-report.docx, or create
+a new source ZIP after the verified documentation commit. Keep archives outside tracked source
+so that a package does not recursively contain itself. From the existing repository:
 
 ```sh
 git status --short
 git rev-parse HEAD
-git archive --format=zip --prefix=banking-management/ --output=../banking-management-submission-2026-11-23.zip HEAD
-sha256sum ../banking-management-submission-2026-11-23.zip
+git archive --format=zip --prefix=banking-management/ --output=../banking-management-submission-2026-12-02.zip HEAD
+sha256sum ../banking-management-submission-2026-12-02.zip
 ```
 
 Use the recorded real final commit; `git archive HEAD` includes only committed files, not pending
 edits. The archive preserves tracked source/documentation and labelled historical records, and
 excludes the Git database, generated target/ output, external settings/cache/tool binaries and
 credentials. Extract it into an empty directory and run the same clean build from its
-banking-management/ folder. The final session verifies that actual delivered archive separately.
+banking-management/ folder. The earlier archive's build evidence applies to that dated archive;
+verify any newly created package rather than assuming it inherits that result.
 
-A ZIP has no Git history. The authentic history remains in the original private repository;
-do not replace that repository with a source import or rewrite its commits. If your professor
-needs GitHub access, arrange that through the normal GitHub access controls using the identity
-specified by the course. No invitation has been sent and privacy has not been changed.
+A ZIP has no Git history. The authentic history remains in the original PUBLIC repository;
+do not replace that repository with a source import or rewrite its commits. The professor can
+view and download the public repository without an invitation. This documentation update does
+not change repository visibility or access settings.
 
 ## Actions you must complete
 

@@ -1,10 +1,13 @@
-# Final technical report — final review edition, 23 November 2026
+# Final technical report — approved report synchronized 2 December 2026
 
 The deliverable is [final-report.docx](final-report.docx). The [PDF preview](final-report-preview.pdf)
 is its reviewed rendering, not a replacement for the PDF's required DOC/DOCX submission format.
 The final technical report is organized by the five required topics rather than the daily history.
-Originally assembled on 21 November, it is refreshed on 23 November with current build evidence,
-verified history/preparation/review status and the remaining personal defense/submission actions.
+The canonical Word file is the student's supplied
+Banking_Management_System_Final_Report_MOAZ_GAD_210303842_VERIFIED.docx, copied unchanged to
+docs/final-report.docx on 2 December. It includes MOAZ GAD, ID 210303842, the personalized cover,
+PUBLIC repository link and corrected sixteen-date statement for the 8–23 November history.
+Its SHA-256 is 20c29fba18464949fe90fe650f791005ee34c8b8a5aaf7e6f78e487528dc9e36.
 The earlier interim draft is preserved byte-for-byte in history/milestone-report-through-nov20.docx.
 
 ## Content and evidence
@@ -22,13 +25,15 @@ PDF, current Java implementation, UML_GUIDE.md, TEST_MATRIX.md, API_EXCEPTION_AU
 DESIGN_REVIEW.md and generated Surefire/JaCoCo XML were used to check claims. No new feature,
 future test result, push or defense completion is asserted by preparing the report.
 
-## Rebuild
+## Preserve the approved Word file; render its preview
 
-The document builder is documentation tooling, not an application entry point. It requires
-Python 3.10+, python-docx, Graphviz (`dot`) and the Liberation Sans font. PDF rendering additionally
-needs LibreOffice (`soffice`); inspection used PyMuPDF. These are not Java/Maven dependencies.
-Install document dependencies through your normal environment configuration; do not commit local
-tool binaries, caches, credentials or machine-specific paths.
+Do not run tools/build_report.py against the approved final report. It is the legacy technical
+draft generator: it writes docs/final-report.docx and does not reproduce the student's polished
+cover, identity or all final wording. It remains available for historical/template study; use
+a separate scratch copy if experimenting. The earlier report editions remain in Git history.
+
+To refresh the PDF preview, render the approved DOCX without editing it. LibreOffice (`soffice`)
+is needed for this optional documentation operation; it is not a Java/Maven dependency.
 
 First run the full build from the repository root:
 
@@ -36,23 +41,18 @@ First run the full build from the repository root:
 mvn clean verify
 ```
 
-Then use the **actual** successful build completion timestamp and current report edition date.
-The checked-in edition was produced with:
+The final Word report's November verification is a dated record, not a claim about a later run.
+Fresh test results are checked separately during the 2 December documentation update. Render:
 
 ```sh
-python tools/build_report.py --as-of 2026-11-23 --verified-at 2026-11-23T16:25:00Z
 soffice -env:UserInstallation=file:///tmp/banking-report-lo --headless --convert-to pdf --outdir /tmp docs/final-report.docx
 cp /tmp/final-report.pdf docs/final-report-preview.pdf
 ```
 
-The builder reads current Surefire counts and JaCoCo counters, rejects missing/nonpassing/skipped
-suite evidence, and embeds freshly rendered images from the three editable DOT sources. Dates are
-explicit. Rebuilding does not certify that narrative, versions, dates, selector references or
-pagination remain accurate: review them whenever code, toolchain or report content changes. The
-narrative records the actual 23 November review and the already verified 8–22 November history;
-passing a later date to the builder does not establish another review or future completion.
-Use a fresh clean verify; old target/ output is not fresh evidence. The timestamp above records
-this edition only and must not be reused as a claim about a later run.
+Check the actual rendered pages, figure presence and layout. Rendering does not certify code,
+test results or a later review. If source or report content changes, inspect the affected claims
+and use a fresh clean verify; old target/ output is not fresh evidence. Preserve the approved
+DOCX bytes when only its preview is being refreshed.
 
 ## Checks performed for this edition
 

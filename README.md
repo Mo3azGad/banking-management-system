@@ -9,6 +9,12 @@ Start with [submission instructions](docs/SUBMISSION.md), the [final Word report
 and [independent review findings](docs/FINAL_REVIEW.md). The technical roadmap ends on 23 November;
 no further automatic development or push is implied.
 
+The final documentation update on 2 December synchronizes the student-supplied verified report
+for **MOAZ GAD — 210303842**, its PDF preview and the public-repository submission instructions.
+The supplied DOCX is the authoritative final report; do not replace it with the legacy draft
+generator output. Its 8–23 November history statement describes 18 commits on 16 dates; this
+later documentation update is a separate real-date commit.
+
 ## Run the tests
 
 Install a **JDK 17 or later** (not just a Java runtime) and Maven 3.9.x, then run:
@@ -119,7 +125,7 @@ not numerical requirements specified by the professor. Single-threaded, in-memor
 
 ## Git and GitHub
 
-Private repository: https://github.com/Mo3azGad/banking-management-system
+**PUBLIC repository:** https://github.com/Mo3azGad/banking-management-system
 
 Original milestone-1 commit `dba37153be8867b854a1aade7f5b891c45ad27aa` and milestone-2 commit
 `244a7b6ed03ddd42f6c262a583f04b9d146aa3d9` are preserved. Milestone 1 was independently checked
@@ -140,7 +146,7 @@ future execution or pushes; verify each actual session and its result separately
 ## Before submission
 
 Follow SUBMISSION.md: rehearse, complete the independent exercise, confirm and attend your defense,
-arrange any required access to the private repository, and upload the Word report/source material
+verify the public repository link, and upload the Word report/source material
 on UZEM by 7 December 2026. No external upload/invitation or student attendance is claimed.
 Further changes require a new request; do not manufacture activity beyond the completed roadmap.
 
